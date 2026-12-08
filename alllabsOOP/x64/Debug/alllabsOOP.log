@@ -1,0 +1,8 @@
+﻿  alllabsOOP.cpp
+C:\Users\Мияа\source\repos\alllabsOOP\alllabsOOP\Classes.h(690,23): warning C4305: инициализация: усечение из "double" в "float"
+  (компиляция исходного файла "alllabsOOP.cpp")
+  
+C:\Users\Мияа\source\repos\alllabsOOP\alllabsOOP\alllabsOOP.cpp(174,1): warning C4715: lab2: значение возвращается не при всех путях выполнения
+C:\Users\Мияа\source\repos\alllabsOOP\alllabsOOP\alllabsOOP.cpp(338,1): warning C4715: lab5: значение возвращается не при всех путях выполнения
+C:\Users\Мияа\source\repos\alllabsOOP\alllabsOOP\alllabsOOP.cpp(128,1): warning C4715: lab1: значение возвращается не при всех путях выполнения
+  alllabsOOP.vcxproj -> C:\Users\Мияа\source\repos\alllabsOOP\x64\Debug\alllabsOOP.exe
